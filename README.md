@@ -1,7 +1,5 @@
 # Create S3 Buckets with Terraform
 
-**Project Link:** [View Project](http://learn.nextwork.org/projects/aws-devops-terraform1)
-
 **Author:** Manish Sharma  
 **Email:** manishsharma7@hotmail.com
 
