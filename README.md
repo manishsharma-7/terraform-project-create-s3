@@ -220,6 +220,7 @@ terraform plan
 ```
 
 **Additional Step if Authentication error**
+
 Step a : install AWS
 
 **MacOS**
